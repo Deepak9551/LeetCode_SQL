@@ -12,4 +12,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Deepak9551/LeetCode_SQL/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/Deepak9551/LeetCode_SQL/tree/master/1661-average-time-of-process-per-machine) |
 | [1757-recyclable-and-low-fat-products](https://github.com/Deepak9551/LeetCode_SQL/tree/master/1757-recyclable-and-low-fat-products) |
+## String
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Deepak9551/LeetCode_SQL/tree/master/0020-valid-parentheses) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Deepak9551/LeetCode_SQL/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/Deepak9551/LeetCode_SQL/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
